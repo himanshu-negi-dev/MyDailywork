@@ -1,8 +1,8 @@
 # Python Programming Internship Tasks
 
 ## Completed Tasks:
-- ✅ To-Do List (GUI)
-- ✅ Calculator (GUI)
+- ✅ To-Do List
+- ✅ Calculator
 - ✅ Weather App (API based)
 
 ## Tech Used:
